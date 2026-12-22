@@ -88,6 +88,7 @@
 
 ## Rust 
 
+- [LaurentMazare/tboard-rs](https://github.com/LaurentMazare/tboard-rs) - Read and write tensorboard data using Rust
 - [perspective-dev/perspective](https://github.com/perspective-dev/perspective) - A data visualization and analytics component, especially well-suited for large and/or streaming datasets.
 - [Lsh0x/rs-stats](https://github.com/Lsh0x/rs-stats) - Statistical library in rust
 - [Byron/dua-cli](https://github.com/Byron/dua-cli) - View disk space usage and delete unwanted data, fast.
