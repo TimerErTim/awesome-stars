@@ -137,6 +137,7 @@
 
 - [Adam-Gleave/svo-rs](https://github.com/Adam-Gleave/svo-rs) - Sparse Voxel Octree (SVO) in Rust.
 - [AnthonyTornetta/Cosmos](https://github.com/AnthonyTornetta/Cosmos) - A multiplayer block-based space exporation game in active development
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 
 ## agent 
 
@@ -184,7 +185,7 @@
 - [Anuken/Mindustry](https://github.com/Anuken/Mindustry) - The automation tower defense RTS
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 - [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus) - Fullstack app framework for web, desktop, and mobile.
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 - [natiginfo/action-detekt-all](https://github.com/natiginfo/action-detekt-all) - Run Detekt static analysis in GitHub Actions with configurable Detekt and Java versions.
 - [korlibs/korge](https://github.com/korlibs/korge) - Korge is a Multiplatform Game Engine written in Kotlin for JVM, Web, Android and iOS.
 
@@ -373,13 +374,12 @@
 
 - [sillohq/core](https://github.com/sillohq/core) - The Buildsmith framework. Fast, async, and built with everything you need to ship.
 - [elftausend/custos](https://github.com/elftausend/custos) - A minimal OpenCL, CUDA, Vulkan and host CPU array manipulation engine / framework.
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 
 ## game 
 
 - [Anuken/Mindustry](https://github.com/Anuken/Mindustry) - The automation tower defense RTS
 - [AnthonyTornetta/Cosmos](https://github.com/AnthonyTornetta/Cosmos) - A multiplayer block-based space exporation game in active development
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
 
 ## game-development 
 
@@ -398,7 +398,7 @@
 - [markusmoenig/Eldiron](https://github.com/markusmoenig/Eldiron) - Create cross-platform classic RPGs in 2D and 3D with powerful built-in world editing tools.
 - [hakolao/sandbox](https://github.com/hakolao/sandbox) - 2D Pixel Physics Simulator
 - [17cupsofcoffee/tetra](https://github.com/17cupsofcoffee/tetra) - 🎮 A simple 2D game framework written in Rust
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 - [korlibs/korge](https://github.com/korlibs/korge) - Korge is a Multiplatform Game Engine written in Kotlin for JVM, Web, Android and iOS.
 
 ## gamedev 
@@ -410,7 +410,7 @@
 - [Nazariglez/notan](https://github.com/Nazariglez/notan) - Cross-platform multimedia layer
 - [markusmoenig/Eldiron](https://github.com/markusmoenig/Eldiron) - Create cross-platform classic RPGs in 2D and 3D with powerful built-in world editing tools.
 - [17cupsofcoffee/tetra](https://github.com/17cupsofcoffee/tetra) - 🎮 A simple 2D game framework written in Rust
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 
 ## generative-ai 
 
@@ -446,7 +446,7 @@
 
 ## html5 
 
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 
 ## image-processing 
 
@@ -456,7 +456,7 @@
 ## ios 
 
 - [DioxusLabs/dioxus](https://github.com/DioxusLabs/dioxus) - Fullstack app framework for web, desktop, and mobile.
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 - [korlibs/korge](https://github.com/korlibs/korge) - Korge is a Multiplatform Game Engine written in Kotlin for JVM, Web, Android and iOS.
 
 ## java 
@@ -484,7 +484,7 @@
 
 ## kotlin 
 
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 - [natiginfo/action-detekt-all](https://github.com/natiginfo/action-detekt-all) - Run Detekt static analysis in GitHub Actions with configurable Detekt and Java versions.
 - [Kotlin/kotlindl](https://github.com/Kotlin/kotlindl) - High-level Deep Learning Framework written in Kotlin and inspired by Keras
 - [korlibs/korge](https://github.com/korlibs/korge) - Korge is a Multiplatform Game Engine written in Kotlin for JVM, Web, Android and iOS.
@@ -505,7 +505,7 @@
 - [alacritty/alacritty](https://github.com/alacritty/alacritty) - A cross-platform, OpenGL terminal emulator.
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 - [surrealdb/surrealist](https://github.com/surrealdb/surrealist) - Surrealist is the ultimate way to visually manage your SurrealDB database
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 
 ## llm 
 
@@ -541,7 +541,7 @@
 - [alacritty/alacritty](https://github.com/alacritty/alacritty) - A cross-platform, OpenGL terminal emulator.
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 - [surrealdb/surrealist](https://github.com/surrealdb/surrealist) - Surrealist is the ultimate way to visually manage your SurrealDB database
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 
 ## markdown 
 
@@ -557,7 +557,7 @@
 
 ## mobile 
 
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 
 ## neovim 
 
@@ -596,7 +596,6 @@
 
 - [alacritty/alacritty](https://github.com/alacritty/alacritty) - A cross-platform, OpenGL terminal emulator.
 - [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu) - A cross-platform, safe, pure-Rust graphics API.
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
 
 ## operating-system 
 
@@ -990,7 +989,7 @@
 - [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) - Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to 
 - [sxyazi/yazi](https://github.com/sxyazi/yazi) - 💥 Blazing fast terminal file manager written in Rust, based on async I/O.
 - [surrealdb/surrealist](https://github.com/surrealdb/surrealist) - Surrealist is the ultimate way to visually manage your SurrealDB database
-- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D game framework written in Kotlin. Build your own game engine on top.
+- [littlektframework/littlekt](https://github.com/littlektframework/littlekt) - A multiplatform WebGPU 2D & 3D game framework written in Kotlin. Build your own game engine on top.
 
 ## workflow 
 
