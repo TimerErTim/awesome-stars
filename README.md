@@ -49,6 +49,7 @@
 - [veltman/flubber](https://github.com/veltman/flubber) - Tools for smoother shape animations.
 - [TimerErTim/TimerErTim](https://github.com/TimerErTim/TimerErTim) - Monorepo for my internet identity and according media/projects.
 - [taylorh140/typst-pintora](https://github.com/taylorh140/typst-pintora) - A packaged version of pintora intended as a typst plugin.
+- [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) - AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.
 - [peter-murray/setup-detekt](https://github.com/peter-murray/setup-detekt) - GitHub Action for resolving and installing a specific version of detekt on a GitHub Actions Runner.
 
 ## Just 
@@ -83,12 +84,12 @@
 - [jkjkil4/JAnim](https://github.com/jkjkil4/JAnim) - Programmatic animation engine for creating precise and smooth animations with real-time feedback
 - [VincentGranville/Machine-Learning](https://github.com/VincentGranville/Machine-Learning) - Material related to my book Intuitive Machine Learning. Some of this material is also featured in my new book Synthetic Data and Generative AI.
 - [9001/copyparty](https://github.com/9001/copyparty) - Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file
-- [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) - "AI-Trader: 100% Fully-Automated Agent-Native Trading"
 - [sillohq/core](https://github.com/sillohq/core) - The Buildsmith framework. Fast, async, and built with everything you need to ship.
 - [ManimCommunity/manim](https://github.com/ManimCommunity/manim) - A community-maintained Python framework for creating mathematical animations.
 
 ## Rust 
 
+- [ShelbyJenkins/holobase](https://github.com/ShelbyJenkins/holobase) - A typed, embedded key-value store for local apps, in pure Rust. Built on redb and rkyv.
 - [LaurentMazare/tboard-rs](https://github.com/LaurentMazare/tboard-rs) - Read and write tensorboard data using Rust
 - [perspective-dev/perspective](https://github.com/perspective-dev/perspective) - A data visualization and analytics component, especially well-suited for large and/or streaming datasets.
 - [Lsh0x/rs-stats](https://github.com/Lsh0x/rs-stats) - Statistical library in rust
@@ -262,7 +263,7 @@
 - [JeppeKlitgaard/impressive-impression](https://github.com/JeppeKlitgaard/impressive-impression) - A highly-configurable, professional CV template
 - [elegaanz/vercanard](https://github.com/elegaanz/vercanard) - A colorful resume template for Typst
 - [Ants-Aare/zero-calc](https://github.com/Ants-Aare/zero-calc) - Calculate and display operations with "Zero" quantities and numbers.
-- [GeronimoCastano/typed-dsa](https://github.com/GeronimoCastano/typed-dsa) - 
+- [GeronimoCastano/typed-dsa](https://github.com/GeronimoCastano/typed-dsa) - Draw data structures and algorithms in Typst: trees, heaps, linked lists, hash tables, graphs, and step-by-step sorting.
 - [pacaunt/sanor](https://github.com/pacaunt/sanor) - A tool for creating precise animated presentation in Typst.
 - [cetz-package/cetz](https://github.com/cetz-package/cetz) - CeTZ: ein Typst Zeichenpaket - A library for drawing stuff with Typst.
 - [guilhermegarcia/synkit](https://github.com/guilhermegarcia/synkit) - A toolkit to create syntactic representations in Typst
