@@ -174,6 +174,7 @@
 
 ## algorithms 
 
+- [GeronimoCastano/typed-dsa](https://github.com/GeronimoCastano/typed-dsa) - Draw data structures and algorithms in Typst: trees, heaps, linked lists, hash tables, graphs, and step-by-step sorting.
 - [rust-ml/linfa](https://github.com/rust-ml/linfa) - A Rust machine learning framework.
 
 ## analytics 
@@ -299,6 +300,7 @@
 
 ## data-structures 
 
+- [GeronimoCastano/typed-dsa](https://github.com/GeronimoCastano/typed-dsa) - Draw data structures and algorithms in Typst: trees, heaps, linked lists, hash tables, graphs, and step-by-step sorting.
 - [orium/rpds](https://github.com/orium/rpds) - Rust persistent data structures
 
 ## data-visualization 
@@ -307,6 +309,7 @@
 
 ## database 
 
+- [ShelbyJenkins/holobase](https://github.com/ShelbyJenkins/holobase) - A typed, embedded key-value store for local apps, in pure Rust. Built on redb and rkyv.
 - [clockworklabs/SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB) - Development at the speed of light
 - [skytable/skytable](https://github.com/skytable/skytable) - Skytable is a modern scalable NoSQL database with BlueQL, designed for performance, scalability and flexibility. Skytable gives you spaces, models, data types, complex collections and more to build po
 - [surrealdb/surrealist](https://github.com/surrealdb/surrealist) - Surrealist is the ultimate way to visually manage your SurrealDB database
@@ -610,7 +613,6 @@
 - [JeppeKlitgaard/impressive-impression](https://github.com/JeppeKlitgaard/impressive-impression) - A highly-configurable, professional CV template
 - [elegaanz/vercanard](https://github.com/elegaanz/vercanard) - A colorful resume template for Typst
 - [Ants-Aare/zero-calc](https://github.com/Ants-Aare/zero-calc) - Calculate and display operations with "Zero" quantities and numbers.
-- [GeronimoCastano/typed-dsa](https://github.com/GeronimoCastano/typed-dsa) - 
 - [pacaunt/sanor](https://github.com/pacaunt/sanor) - A tool for creating precise animated presentation in Typst.
 - [typstyle-rs/typstyle](https://github.com/typstyle-rs/typstyle) - Beautiful and reliable typst code formatter
 - [PhilRoli/claudeusage](https://github.com/PhilRoli/claudeusage) - Menu bar app for tracking Claude Code usage limits and token costs
@@ -633,7 +635,6 @@
 - [LucaCiucci/bob-typ](https://github.com/LucaCiucci/bob-typ) - svgbob for typst, powered by wasm
 - [fenjalien/metro](https://github.com/fenjalien/metro) - A typst package to add typsetting to units!
 - [ragtux/kip](https://github.com/ragtux/kip) - Kip: Pikchr diagram language integration for Typst - render PIC-like diagrams as SVG. Visit https://pikchr.org/ for additional details.
-- [GeronimoCastano/typed-smiles](https://github.com/GeronimoCastano/typed-smiles) - Render SMILES chemical structure strings as 2D molecular diagrams in Typst documents.
 - [PabloRuizCuevas/numty](https://github.com/PabloRuizCuevas/numty) - Numeric Typst
 - [TimerErTim/hagenberg-thesis-typst](https://github.com/TimerErTim/hagenberg-thesis-typst) - Optionated Typst thesis template for Campus Hagenberg, University of applied sciences Upper Austria, suitable for bachelor's thesis and potentially more (master's thesis, lab reports, ...)
 - [sermuns/ratatypst](https://github.com/sermuns/ratatypst) - PoC Typst package to render Ratatui apps
@@ -671,7 +672,7 @@
 - [pdfpc/pdfpc](https://github.com/pdfpc/pdfpc) - A presenter console with multi-monitor support for PDF files.
 - [linebender/vello](https://github.com/linebender/vello) - A GPU compute-centric 2D renderer.
 - [cloudflare/pingora](https://github.com/cloudflare/pingora) - A library for building fast, reliable and evolvable network services.
-- [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) - "AI-Trader: 100% Fully-Automated Agent-Native Trading"
+- [HKUDS/AI-Trader](https://github.com/HKUDS/AI-Trader) - AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.
 - [touying-typ/touying](https://github.com/touying-typ/touying) - Touying is a powerful package for creating presentation slides in Typst.
 - [Mc-Zen/zero](https://github.com/Mc-Zen/zero) - Precise scientific number and unit formatting for Typst.
 - [polylux-typ/polylux](https://github.com/polylux-typ/polylux) - A package for creating slides in Typst
@@ -775,6 +776,7 @@
 
 ## rust 
 
+- [ShelbyJenkins/holobase](https://github.com/ShelbyJenkins/holobase) - A typed, embedded key-value store for local apps, in pure Rust. Built on redb and rkyv.
 - [perspective-dev/perspective](https://github.com/perspective-dev/perspective) - A data visualization and analytics component, especially well-suited for large and/or streaming datasets.
 - [stalwartlabs/stalwart](https://github.com/stalwartlabs/stalwart) - All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).
 - [rust-ml/linfa](https://github.com/rust-ml/linfa) - A Rust machine learning framework.
@@ -784,6 +786,7 @@
 - [yetidevworks/drydock](https://github.com/yetidevworks/drydock) - What's uncommitted, unpushed, and unreleased across every repo you own. A live TUI dashboard for a fleet of git repos.
 - [0xPlaygrounds/rig](https://github.com/0xPlaygrounds/rig) - ⚙️🦀 Build modular and scalable LLM Applications in Rust
 - [rust-lang/rust](https://github.com/rust-lang/rust) - Empowering everyone to build reliable and efficient software.
+- [GeronimoCastano/typed-smiles](https://github.com/GeronimoCastano/typed-smiles) - Render SMILES chemical structure strings as 2D molecular diagrams in Typst documents.
 - [iii-hq/iii](https://github.com/iii-hq/iii) - Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
 - [domcyrus/rustnet](https://github.com/domcyrus/rustnet) - Your network, in your terminal. An open-source, cross-platform network monitor built in Rust. See which processes connect where, in real time.
 - [RightNow-AI/openfang](https://github.com/RightNow-AI/openfang) - Open-source Agent Operating System
@@ -957,6 +960,7 @@
 
 ## visualization 
 
+- [GeronimoCastano/typed-dsa](https://github.com/GeronimoCastano/typed-dsa) - Draw data structures and algorithms in Typst: trees, heaps, linked lists, hash tables, graphs, and step-by-step sorting.
 - [ad-si/Woxi](https://github.com/ad-si/Woxi) - Wolfram Language / Mathematica reimplementation in Rust (Wolfram oxidized)
 - [jkjkil4/JAnim](https://github.com/jkjkil4/JAnim) - Programmatic animation engine for creating precise and smooth animations with real-time feedback
 - [lilaq-project/lilaq](https://github.com/lilaq-project/lilaq) - Advanced data visualization with Typst.
