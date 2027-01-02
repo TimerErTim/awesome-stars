@@ -348,7 +348,7 @@
 
 ## dsh-plugin 
 
-- [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun) - OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond sof
+- [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun) - An open-source, distributed AI workspace that brings your favorite agents, projects, and devices together. Build software, create content, and automate everyday work from anywhere.
 
 ## electron 
 
@@ -945,7 +945,7 @@
 
 ## vibe-coding 
 
-- [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun) - OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond sof
+- [openBitFun/OpenBitFun](https://github.com/openBitFun/OpenBitFun) - An open-source, distributed AI workspace that brings your favorite agents, projects, and devices together. Build software, create content, and automate everyday work from anywhere.
 - [leereilly/gh-dungeons](https://github.com/leereilly/gh-dungeons) - A GitHub CLI extension roguelike dungeon crawler that turns your codebase into a playable game. Procedurally generated, deterministic dungeons are unique to each repository and SHA.
 
 ## video 
